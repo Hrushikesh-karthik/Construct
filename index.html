@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Builders | Construction Company</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top bar - like bkphomes contact strip -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="mailto:info@construction.com" class="top-link">info@construction.com</a>
+      <a href="tel:+919281064747" class="top-link">+91 92810 64747</a>
+      <a href="#contact" class="top-cta">Get Free Quote</a>
+    </div>
+  </div>
+
+  <!-- Main header & nav -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">HomeBuilders</a>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero - like Festival Offer banner -->
+  <section id="home" class="hero">
+    <div class="hero-slide active">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80" alt="Construction site" class="hero-bg">
+      <div class="hero-content">
+        <span class="hero-tag">Residential & Commercial</span>
+        <h1>Build Your Dream Space</h1>
+        <p>Quality construction, on time, every time.</p>
+        <a href="#contact" class="btn btn-primary">Start Your Project</a>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80" alt="Modern building" class="hero-bg">
+      <div class="hero-content">
+        <span class="hero-tag">Trusted Since 2010</span>
+        <h1>Expert Construction Services</h1>
+        <p>From foundation to finish—we deliver excellence.</p>
+        <a href="#projects" class="btn btn-primary">View Our Work</a>
+      </div>
+    </div>
+    <div class="hero-dots">
+      <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+    </div>
+  </section>
+
+  <!-- Category-style services (like Sofa, Dining, Beds) -->
+  <section class="categories">
+    <div class="container">
+      <div class="category-grid">
+        <a href="#services" class="category-card">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Residential homes">
+          </div>
+          <h3>Residential</h3>
+          <p>Homes & Villas</p>
+        </a>
+        <a href="#services" class="category-card">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Commercial building">
+          </div>
+          <h3>Commercial</h3>
+          <p>Offices & Retail</p>
+        </a>
+        <a href="#services" class="category-card">
+          <div class="category-img">
+            <img src="https://media.istockphoto.com/id/1477568723/photo/remodeling-chaos.webp?a=1&b=1&s=612x612&w=0&k=20&c=7ullHbvvDbcMioK4IvOfuCEDCa_3bgnpHJbLYDkkWeQ=" alt="Renovation work">
+          </div>
+          <h3>Renovation</h3>
+          <p>Upgrades & Remodel</p>
+        </a>
+        <a href="#services" class="category-card">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Interior design">
+          </div>
+          <h3>Interior</h3>
+          <p>Design & Build</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Services - like Our best Category -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>Browse our range of construction and building solutions.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="New construction">
+          </div>
+          <span class="badge">Popular</span>
+          <h3>New Construction</h3>
+          <p>Full turnkey construction from design to handover.</p>
+          <a href="#contact" class="card-link">Get Quote</a>
+        </article>
+        <article class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Home renovation">
+          </div>
+          <span class="badge">5% Off</span>
+          <h3>Home Renovation</h3>
+          <p>Kitchen, bathroom & whole-house renovations.</p>
+          <a href="#contact" class="card-link">Get Quote</a>
+        </article>
+        <article class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="Commercial build">
+          </div>
+          <span class="badge">New</span>
+          <h3>Commercial Build</h3>
+          <p>Offices, shops, and commercial complexes.</p>
+          <a href="#contact" class="card-link">Get Quote</a>
+        </article>
+        <article class="service-card">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80" alt="Interior design">
+          </div>
+          <h3>Interior Design</h3>
+          <p>Custom interiors and finishing solutions.</p>
+          <a href="#contact" class="card-link">Get Quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects - like Best Deals -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+        <p>Browse the collection of our completed projects.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Modern villa">
+          </div>
+          <span class="badge">Completed</span>
+          <h3>Modern Villa</h3>
+          <p>4BHK luxury villa with pool</p>
+          <a href="#contact" class="card-link">View Details</a>
+        </article>
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&q=80" alt="Office complex">
+          </div>
+          <span class="badge">New</span>
+          <h3>Office Complex</h3>
+          <p>5-floor commercial building</p>
+          <a href="#contact" class="card-link">View Details</a>
+        </article>
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80" alt="Apartment block">
+          </div>
+          <span class="badge">5% Off</span>
+          <h3>Apartment Block</h3>
+          <p>24 units residential project</p>
+          <a href="#contact" class="card-link">View Details</a>
+        </article>
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="Retail space">
+          </div>
+          <h3>Retail Space</h3>
+          <p>Showroom & retail renovation</p>
+          <a href="#contact" class="card-link">View Details</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Us</h2>
+        <p>Quality, transparency, and timely delivery.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">10+</div>
+          <h3>Years Experience</h3>
+          <p>Trusted by hundreds of clients.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">200+</div>
+          <h3>Projects Done</h3>
+          <p>Residential and commercial.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">98%</div>
+          <h3>Client Satisfaction</h3>
+          <p>On-time, on-budget delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / News - like Post From Blogs -->
+  <section class="section blog-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Latest News</h2>
+        <p>Updates and insights from our team.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" alt="New project launch">
+          </div>
+          <div class="blog-meta">By Admin · Jan 29, 2025</div>
+          <h3>New Project Launch</h3>
+          <p>We're excited to announce our latest residential project in the heart of the city.</p>
+          <a href="#" class="card-link">Read more</a>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Construction tips">
+          </div>
+          <div class="blog-meta">By Admin · Jan 28, 2025</div>
+          <h3>Construction Tips</h3>
+          <p>Essential tips for planning your home construction budget and timeline.</p>
+          <a href="#" class="card-link">Read more</a>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1581091226829-a2a42f326f39?w=600&q=80" alt="Award recognition">
+          </div>
+          <div class="blog-meta">By Admin · Jan 25, 2025</div>
+          <h3>Award Recognition</h3>
+          <p>Our team received the Best Builder Award for sustainable construction.</p>
+          <a href="#" class="card-link">Read more</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <p>Ready to start your project? We'd love to hear from you.</p>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-info">
+          <p><strong>Email:</strong> <a href="mailto:info@construction.com">info@construction.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919281064747">+91 92810 64747</a></p>
+          <p><strong>Address:</strong> 123 Construction Ave, Building City</p>
+        </div>
+        <!-- Replace data-formspree-id with your Form ID from https://formspree.io (free signup) -->
+        <form class="contact-form" data-formspree-id="your-form-id" action="#" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <input type="tel" name="phone" placeholder="Phone">
+          <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+          <p class="form-message" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>HomeBuilders</h4>
+        <p>Quality construction for homes and businesses. Building dreams since 2010.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Residential</a>
+        <a href="#services">Commercial</a>
+        <a href="#services">Renovation</a>
+        <a href="#services">Interior</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>info@construction.com</p>
+        <p>+91 92810 64747</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 HomeBuilders. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
